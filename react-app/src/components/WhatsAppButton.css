@@ -1,0 +1,47 @@
+.whatsapp-wrapper {
+    position: fixed;
+    bottom: 10px;
+    right: 2px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    z-index: 999;
+}
+
+.circular_btn {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(18, 175, 18);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    z-index: 1000;
+}
+
+.circular_btn .fa-whatsapp {
+    color: white;
+    font-size: 28px;
+}
+
+.whatsapp-message {
+    background: rgb(18, 175, 18);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 30px;
+    opacity: 0;
+    transform: translateY(15px) scale(0.95);
+    pointer-events: none;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.whatsapp-wrapper:hover .whatsapp-message {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}

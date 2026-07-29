@@ -1,0 +1,454 @@
+.header {
+    width: 100%;
+    text-align: center;
+    margin: 0px 0px 50px;
+    font-size: 20px;
+}
+
+.header h1 {
+    font-size: 55px;
+    font-weight: bolder;
+    margin: 20px;
+}
+
+.header .choices ul {
+    display: flex;
+    justify-content: center;
+    margin: 10px 30px;
+    padding: 30px 0px 0px 0px;
+    gap: 30px;
+}
+
+.search-container {
+    margin: 24px auto;
+}
+
+.header .choices ul li {
+    list-style: none;
+    margin: 0px 5px;
+    padding: 0px 5px 4px;
+    cursor: pointer;
+}
+
+.header .choices .underlined {
+    border-bottom: 1px solid transparent;
+    transition: border-bottom 0.1s ease;
+}
+
+.header .choices .underlined:hover {
+    border-bottom: 1px solid rgb(8, 8, 40);
+}
+
+.default-search {
+    position: relative;
+    display: inline-block;
+    max-width: 900px;
+}
+
+.default-search input {
+    display: flex;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px 120px 12px 40px;
+    border: 6px solid rgb(8, 8, 40);
+    margin: 22px;
+    border-radius: 64px;
+    font-size: 17px;
+}
+
+.default-search .fa-solid {
+    position: absolute;
+    top: 50%;
+    left: 43px;
+    transform: translateY(-50%);
+    color: rgb(8, 8, 40);
+    font-size: 18px;
+    pointer-events: none;
+}
+
+.search-container .search-button {
+    position: absolute;
+    right: -10px;
+    top: 15%;
+    height: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    padding: 20px;
+    color: white;
+    border-radius: 28px;
+    background: rgb(8, 8, 40);
+    border: none;
+    cursor: pointer;
+}
+
+.flights-search .fixed-text {
+    color: rgb(8, 8, 40);
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.flights-search #search-flight {
+    display: flex;
+    margin: 25px;
+    gap: 14px;
+    align-items: center;
+    justify-content: center;
+}
+
+.flights-search .input-placeholder {
+    border: none;
+    background-color: transparent;
+    width: 100%;
+    font-size: 1rem;
+    outline: none;
+    color: #8c8c8c;
+}
+
+.flights-search .input-group {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #f7f9fa;
+    border: 1px solid #e0e4e6;
+    border-radius: 50px;
+    flex-grow: 1;
+    max-width: 250px;
+}
+
+#btn-src {
+    background-color: rgb(8, 8, 40);
+    color: white;
+    padding: 10px;
+    border-radius: 34px;
+    cursor: pointer;
+    border: none;
+}
+
+.hero {
+    height: 500px;
+    max-width: 1280px;
+    background-color: rgb(8, 8, 40);
+    color: white;
+    border-radius: 20px;
+    display: flex;
+    margin: 0 auto;
+}
+
+.hero:hover {
+    cursor: pointer;
+}
+
+.hero .left {
+    height: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    flex: 1 1 0;
+    margin: 7px 55px 10px 5px;
+    padding: 25px;
+    position: relative;
+}
+
+.hero .left .slideshow {
+    width: 100%;
+    height: 80%;
+    position: relative;
+    overflow: hidden;
+    margin: auto;
+    margin-left: 38px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.hero .left .slideshow .slide {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+.hero .left .slideshow .slide img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.hero .left .mention-capsule {
+    background-color: rgb(8, 8, 40);
+    width: 80px;
+    position: absolute;
+    border-radius: 20px;
+    justify-content: center;
+    border: 1px solid white;
+    padding: 6px;
+    bottom: 78px;
+    left: 70px;
+}
+
+.hero .partition {
+    height: 440px;
+    width: 0.1px;
+    background-color: white;
+    margin-top: 24px;
+}
+
+.hero .right {
+    height: 100%;
+    min-width: 0;
+    flex: 1 1 0;
+    box-sizing: border-box;
+}
+
+.hero .right .content {
+    height: 80%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+    margin: 20px 0px;
+    padding: 25px;
+}
+
+.hero .right .content .heading {
+    width: 350px;
+    font-size: 48px;
+    margin: 10px;
+}
+
+#btn-book-now {
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 18px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    border: none;
+}
+
+.destinations {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 40px auto;
+    max-width: 1350px;
+    padding: 22px;
+    box-sizing: border-box;
+}
+
+.destinations h1 {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.slider-window {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.slider-container {
+    position: relative;
+    width: 100%;
+}
+
+.destinations .slider-track {
+    display: flex;
+    transition: transform 0.4s ease-in-out;
+}
+
+.img-container {
+    position: relative;
+    min-width: 250px;
+    max-width: 280px;
+    flex-shrink: 0;
+    margin-right: 12px;
+    margin-top: 22px;
+}
+
+.destinations .slider-track .img-container img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.dest-caption {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    color: #fff;
+    padding: 6px 12px;
+    border-top-right-radius: 8px;
+    font-size: 30px;
+    font-weight: bolder;
+}
+
+.prev,
+.next {
+    position: absolute;
+    top: 40%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 2;
+    border-radius: 100%;
+    padding: 10px;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+.featured-tours {
+    display: flex;
+    flex-direction: column;
+    margin: 14px;
+    padding: 34px;
+    align-items: center;
+}
+
+.featured-tours h1 {
+    font-size: 50px;
+    font-weight: bolder;
+}
+
+.featured-tours .tour-cards {
+    display: flex;
+    justify-content: center;
+    padding: 34px;
+    gap: 52px;
+}
+
+.featured-tours .tour-cards .first-tour {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 450px;
+    width: 360px;
+    background-color: #fff;
+    border-radius: 6px;
+    box-shadow: 0 4px 24px rgba(8, 8, 40, 0.15);
+    border: 1px solid #e0e0e0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.featured-tours .tour-cards .first-tour:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.featured-tours .tour-cards .first-tour img {
+    height: 300px;
+    width: 360px;
+    margin: 0;
+}
+
+.featured-tours .tour-cards .tour-information {
+    width: 300px;
+    margin: 10px;
+    padding: 12px;
+}
+
+.information-capsules {
+    display: flex;
+    margin: 22px 28px 0px;
+    gap: 20px;
+}
+
+.tour-information p {
+    padding: 5px;
+}
+
+.tour-location {
+    padding: 5px;
+    font-size: 15px;
+    color: #555;
+}
+
+.price-capsule,
+.rate-capsule {
+    background-color: rgb(8, 8, 40);
+    color: white;
+    font-size: 15px;
+    border-radius: 5px;
+    padding: 6px;
+}
+
+.rate-capsule .fas,
+.far {
+    color: white;
+    padding: 2px;
+}
+
+@media (max-width: 900px) {
+    .header h1 {
+        font-size: 32px;
+    }
+
+    .header .choices ul {
+        flex-direction: column;
+        gap: 10px;
+        margin: 0;
+        padding: 10px 0 0 0;
+    }
+
+    .default-search input {
+        font-size: 15px;
+        padding: 12px 60px 10px 20px;
+    }
+
+    .hero {
+        width: 100%;
+        flex-direction: column;
+        height: auto;
+        border-radius: 0;
+    }
+
+    .hero .left,
+    .hero .right {
+        margin: 0;
+        padding: 10px;
+    }
+
+    .hero .partition {
+        display: none;
+    }
+
+    .hero .right .content .heading {
+        font-size: 28px;
+        width: 100%;
+    }
+
+    .featured-tours h1 {
+        font-size: 32px;
+    }
+
+    .featured-tours .tour-cards {
+        flex-direction: column;
+        gap: 24px;
+        padding: 0;
+    }
+
+    .featured-tours .tour-cards .first-tour {
+        width: 100%;
+        height: auto;
+    }
+
+    .featured-tours .tour-cards .first-tour img {
+        width: 100%;
+        height: 180px;
+    }
+}

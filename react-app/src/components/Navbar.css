@@ -1,0 +1,173 @@
+.navbar ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    height: 100px;
+}
+
+.navbar ul li {
+    list-style: none;
+    cursor: pointer;
+    position: relative;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.capsule {
+    border-radius: 18px;
+    padding: 8px;
+    transition: background-color 0.1s;
+}
+
+.capsule:hover {
+    background-color: rgb(239, 237, 237);
+}
+
+.navbar ul li img {
+    height: 220px;
+    width: 230px;
+}
+
+.navbar .drop-down {
+    display: none;
+    position: absolute;
+    width: 220px;
+    height: auto;
+    top: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgb(253, 253, 245);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 0;
+    margin: 0;
+    overflow: visible;
+    list-style: none;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    min-width: unset;
+    max-width: unset;
+    z-index: 100;
+}
+
+.navbar .drop-down::before {
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-bottom: 10px solid rgb(253, 253, 245);
+}
+
+.navbar .drop-down::after {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 9px solid transparent;
+    border-right: 9px solid transparent;
+    border-bottom: 12px solid #ddd;
+    z-index: -1;
+}
+
+.navbar .drop-down li {
+    padding: 10px 15px;
+    margin: 0;
+    list-style: none;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    width: 100%;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.navbar .drop-down li:hover {
+    background: rgb(239, 237, 237);
+}
+
+#btn-log-in,
+#btn-sign-up {
+    border-radius: 30px;
+    padding: 10px;
+    background-color: rgb(8, 8, 40);
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+#btn-user-dashboard {
+    padding: 12px;
+    border-radius: 80%;
+    cursor: pointer;
+    box-shadow: rgba(0, 0, 0, 0.2);
+    color: rgb(8, 8, 40);
+    font-size: 22px;
+    background: none;
+    border: none;
+}
+
+#btn-user-dashboard .fas {
+    font-size: 20px;
+}
+
+.user-dashboard {
+    position: relative;
+    display: flex;
+}
+
+.tooltip {
+    visibility: hidden;
+    opacity: 0;
+    width: max-content;
+    background-color: rgb(8, 8, 40);
+    color: #fff;
+    text-align: center;
+    padding: 5px 10px;
+    border-radius: 6px;
+    position: absolute;
+    top: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: opacity 0.3s;
+    font-size: 14px;
+    white-space: nowrap;
+    z-index: 100;
+}
+
+.user-dashboard:hover .tooltip {
+    visibility: visible;
+    opacity: 1;
+}
+
+@media (max-width: 1200px) {
+    .navbar ul {
+        flex-direction: column;
+        height: auto;
+        gap: 10px;
+    }
+
+    .navbar ul li img {
+        height: 120px;
+        width: 130px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar ul {
+        flex-direction: column;
+        gap: 6px;
+        height: auto;
+    }
+
+    .navbar ul li img {
+        height: 70px;
+        width: 80px;
+    }
+}
